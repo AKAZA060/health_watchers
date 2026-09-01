@@ -1,12 +1,8 @@
 # =============================================================================
 # Environment & Secrets
 # =============================================================================
-.env
-.env.local
 .env.*.local
-.env.production
 .env.production.local
-.env.staging
 .env.test.local
 .env.development.local
 .env.save
@@ -117,7 +113,6 @@ tsconfig.tsbuildinfo
 # =============================================================================
 # Editor & IDE
 # =============================================================================
-.vscode/
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
@@ -265,3 +260,7 @@ benchmark-*.json
 *.repl.ts
 *.debug.ts
 scratch.*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

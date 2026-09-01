@@ -250,6 +250,8 @@ def generate_api_key(length=64):
     import string
     import secrets
     
+import utils.transport
+import utils.session
     alphabet = string.ascii_letters + string.digits
     key = ''.join(secrets.choice(alphabet) for i in range(length))
     return key

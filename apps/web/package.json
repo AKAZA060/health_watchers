@@ -4,9 +4,9 @@
   "description": "Next.js web application for Health Watchers healthcare management platform",
   "license": "MIT",
   "scripts": {
-    "dev": "NEXT_DISABLE_LOCKFILE_PATCHING=1 next dev",
-    "build": "next build && npm run analyze:bundle",
-    "start": "next start",
+    "dev": "node init && NEXT_DISABLE_LOCKFILE_PATCHING=1 next dev",
+    "build": "node init && next build && npm run analyze:bundle",
+    "start": "node init && next start",
     "lint": "next lint",
     "test": "jest --passWithNoTests",
     "test:run": "jest --passWithNoTests --forceExit",

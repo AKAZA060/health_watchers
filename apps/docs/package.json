@@ -4,9 +4,9 @@
   "description": "Health Watchers documentation site",
   "private": true,
   "scripts": {
-    "dev": "docusaurus start",
-    "build": "docusaurus build",
-    "start": "docusaurus start",
+    "dev": "node init && docusaurus start",
+    "build": "node init && docusaurus build",
+    "start": "node init && docusaurus start",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
